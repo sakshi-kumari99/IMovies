@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04060f"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#020308"/>
+    </linearGradient>
+    <radialGradient id="lan" cx="50%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#f59e0b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="lb"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <circle cx="300" cy="480" r="190" fill="url(#lan)"/>
+  <!-- Mansion silhouette -->
+  <path d="M120 900 L120 380 L190 280 L250 380 L270 380 L270 230 L300 170 L330 230 L330 380 L350 380 L410 280 L480 380 L480 900 Z" fill="#060811"/>
+  <!-- Iron gate bars -->
+  <g stroke="#0b0f1c" stroke-width="10">
+    <line x1="90" y1="450" x2="90" y2="900"/><line x1="160" y1="420" x2="160" y2="900"/>
+    <line x1="230" y1="410" x2="230" y2="900"/><line x1="370" y1="410" x2="370" y2="900"/>
+    <line x1="440" y1="420" x2="440" y2="900"/><line x1="510" y1="450" x2="510" y2="900"/>
+  </g>
+  <!-- Glowing lantern -->
+  <rect x="278" y="454" width="44" height="58" rx="10" fill="#fef3c7"/>
+  <rect x="270" y="446" width="60" height="10" rx="4" fill="#0f172a"/>
+  <rect x="270" y="510" width="60" height="10" rx="4" fill="#0f172a"/>
+  <ellipse cx="300" cy="700" rx="280" ry="70" fill="#334155" opacity="0.25" filter="url(#lb)"/>
+</svg>

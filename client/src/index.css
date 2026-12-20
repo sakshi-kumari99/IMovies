@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --color-cinema-bg: #09090d;
+  --color-cinema-surface: #121218;
+  --color-cinema-card: #181820;
+  --color-cinema-border: #262632;
+  --color-accent: #ff453a;
+  --color-accent-hover: #ff5e54;
+  --color-orange-bento: #ff6b2b;
+  --color-gold: #fbbf24;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #09090d;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: #09090d;
+  background-image:
+    radial-gradient(ellipse 65% 45% at 88% -5%, rgba(255, 59, 48, 0.14), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 8% 12%, rgba(255, 107, 43, 0.08), transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+}
+
+/* Glassmorphism panels */
+.glass {
+  background: rgba(18, 18, 24, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(15, 15, 21, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Ticket perforation dashed line */
+.ticket-divider {
+  border-top: 1.5px dashed rgba(255, 255, 255, 0.14);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b10;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2b38;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f52;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Curved screen glow */
+.cinema-screen-curve {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.08), rgba(56, 189, 248, 0.75), rgba(56, 189, 248, 0.08));
+  box-shadow: 0 12px 38px rgba(56, 189, 248, 0.25);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-ticket,
+  #printable-ticket * {
+    visibility: visible;
+  }
+  #printable-ticket {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #121218 !important;
+    color: #fff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

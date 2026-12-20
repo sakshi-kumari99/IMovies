@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050b1f"/>
+      <stop offset="48%" stop-color="#0c264a"/>
+      <stop offset="100%" stop-color="#061326"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="72%" cy="28%" r="22%">
+      <stop offset="0%" stop-color="#e0f7ff"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0c264a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#1d4ed8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050b1f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#moon)"/>
+  <circle cx="920" cy="195" r="76" fill="#bae6fd" opacity="0.9"/>
+  <circle cx="800" cy="145" r="24" fill="#7dd3fc" opacity="0.72"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <!-- Bioluminescent arches -->
+  <path d="M120 720 Q360 120 760 480" stroke="#22d3ee" stroke-width="26" fill="none" opacity="0.3" filter="url(#b)"/>
+  <path d="M140 720 Q360 140 740 490" stroke="#0b1f3a" stroke-width="34" fill="none"/>
+  <path d="M140 720 Q360 140 740 490" stroke="#38bdf8" stroke-width="3" fill="none" opacity="0.8"/>
+  <path d="M560 720 Q880 180 1240 540" stroke="#06b6d4" stroke-width="22" fill="none" opacity="0.28" filter="url(#b)"/>
+  <path d="M580 720 Q880 200 1220 550" stroke="#07182d" stroke-width="30" fill="none"/>
+  <rect y="500" width="1280" height="220" fill="#04101e" opacity="0.75"/>
+  <line x1="0" y1="500" x2="1280" y2="500" stroke="#38bdf8" stroke-width="2" opacity="0.5"/>
+  <ellipse cx="920" cy="540" rx="180" ry="12" fill="#38bdf8" opacity="0.28" filter="url(#b)"/>
+  <circle cx="260" cy="180" r="1.5" fill="#fff" opacity="0.8"/>
+  <circle cx="480" cy="90" r="2" fill="#bae6fd" opacity="0.9"/>
+  <circle cx="640" cy="240" r="1.5" fill="#fff" opacity="0.7"/>
+  <circle cx="1090" cy="130" r="2" fill="#7dd3fc" opacity="0.8"/>
+</svg>

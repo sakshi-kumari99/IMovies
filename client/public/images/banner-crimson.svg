@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g1" cx="62%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#ff2e3b" stop-opacity="0.72"/>
+      <stop offset="38%" stop-color="#6a0f1f" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#09070a"/>
+    </radialGradient>
+    <linearGradient id="beam1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7a59" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09070a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam2" x1="100%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b30" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#09070a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="#09070a"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+  <polygon points="180,0 560,0 920,720 420,720" fill="url(#beam1)"/>
+  <polygon points="780,0 1120,0 740,720 340,720" fill="url(#beam2)"/>
+  <circle cx="800" cy="290" r="190" fill="#ff453a" opacity="0.2" filter="url(#blur)"/>
+  <circle cx="460" cy="480" r="220" fill="#7c1125" opacity="0.3" filter="url(#blur)"/>
+  <!-- Stage floor reflections -->
+  <ellipse cx="640" cy="680" rx="580" ry="120" fill="#ff2e3b" opacity="0.14"/>
+  <!-- Minimalist silhouetted theatrical stage arcs -->
+  <path d="M0 540 Q640 420 1280 540 L1280 720 L0 720 Z" fill="#0c080c" opacity="0.88"/>
+  <path d="M510 530 C510 380, 560 280, 610 260 C650 245, 675 290, 650 350 C635 385, 655 440, 665 530 Z" fill="#060406"/>
+  <path d="M680 530 C690 420, 725 320, 755 300 C785 280, 810 320, 790 380 C775 430, 770 480, 775 530 Z" fill="#080508"/>
+  <g opacity="0.65">
+    <circle cx="420" cy="210" r="2.5" fill="#ffb199"/>
+    <circle cx="520" cy="140" r="1.8" fill="#ff7a59"/>
+    <circle cx="710" cy="180" r="3" fill="#ffd2c2"/>
+    <circle cx="880" cy="250" r="2" fill="#ff6b57"/>
+    <circle cx="940" cy="160" r="2.2" fill="#ff9e8a"/>
+    <circle cx="620" cy="120" r="1.5" fill="#fff"/>
+  </g>
+</svg>

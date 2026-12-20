@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#170826"/>
+      <stop offset="52%" stop-color="#4c1d95"/>
+      <stop offset="100%" stop-color="#2e071a"/>
+    </linearGradient>
+    <filter id="vb"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <circle cx="150" cy="240" r="120" fill="#ec4899" opacity="0.55" filter="url(#vb)"/>
+  <circle cx="460" cy="360" r="140" fill="#f43f5e" opacity="0.45" filter="url(#vb)"/>
+  <circle cx="290" cy="610" r="160" fill="#8b5cf6" opacity="0.48" filter="url(#vb)"/>
+  <circle cx="140" cy="460" r="22" fill="#f9a8d4" opacity="0.5"/>
+  <circle cx="430" cy="180" r="32" fill="#fda4af" opacity="0.45"/>
+  <circle cx="380" cy="540" r="18" fill="#c4b5fd" opacity="0.55"/>
+  <path d="M160 440 Q300 320 440 440 Z" fill="#0d0416"/>
+  <line x1="300" y1="440" x2="300" y2="560" stroke="#0d0416" stroke-width="6"/>
+  <rect x="255" y="545" width="38" height="220" rx="18" fill="#090310"/>
+  <rect x="307" y="560" width="36" height="205" rx="18" fill="#12051d"/>
+  <rect y="750" width="600" height="150" fill="#090310" opacity="0.9"/>
+</svg>

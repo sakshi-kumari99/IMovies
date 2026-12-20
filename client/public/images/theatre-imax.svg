@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#09090d"/>
+      <stop offset="100%" stop-color="#181114"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5e3a" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0b0b10"/>
+    </linearGradient>
+    <filter id="tb"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1200" height="640" fill="url(#wall)"/>
+  <ellipse cx="600" cy="180" rx="520" ry="150" fill="#ff4d3d" opacity="0.16" filter="url(#tb)"/>
+  <path d="M120 80 Q600 40 1080 80 L1080 340 Q600 310 120 340 Z" fill="url(#scr)" stroke="#ff5a3c" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M120 340 Q600 310 1080 340" stroke="#38bdf8" stroke-width="4" fill="none" opacity="0.5"/>
+  <!-- Tiered velvet rows -->
+  <g fill="#1c1418">
+    <rect x="160" y="395" width="880" height="32" rx="8"/>
+    <rect x="130" y="445" width="940" height="38" rx="10"/>
+    <rect x="90" y="502" width="1020" height="44" rx="12"/>
+    <rect x="40" y="566" width="1120" height="58" rx="14"/>
+  </g>
+  <g fill="#ff4d3d" opacity="0.72">
+    <rect x="150" y="427" width="8" height="4" rx="2"/><rect x="1042" y="427" width="8" height="4" rx="2"/>
+    <rect x="120" y="483" width="10" height="5" rx="2"/><rect x="1070" y="483" width="10" height="5" rx="2"/>
+    <rect x="80" y="546" width="12" height="5" rx="2"/><rect x="1108" y="546" width="12" height="5" rx="2"/>
+  </g>
+</svg>
