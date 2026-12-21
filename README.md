@@ -1,48 +1,130 @@
-# IMovies – Movie Ticket Booking Made Simple 🎬
+# IMovies — Movie Ticket Booking Made Simple
 
-A full-stack movie ticket booking platform built using the MERN stack. IMovies provides an interactive experience for exploring movies, selecting theatres and showtimes, booking seats, and managing digital tickets.
+A modern, full-stack movie ticket booking platform built using the **MERN stack**. IMovies brings movie discovery, theatre selection, seat booking, and digital ticket management together in a user-friendly web application.
 
-## 🚀 Tech Stack
+The project combines a responsive React frontend with a Node.js and Express backend, supported by MongoDB for data storage.
 
-**Frontend**
-- React.js
-- Vite
-- Tailwind CSS
-- Framer Motion
-- Axios
+---
 
-**Backend**
-- Node.js
-- Express.js
-- REST API
-- JWT Authentication
-- bcryptjs
+## Features Implemented
 
-**Database**
-- MongoDB
-- Mongoose
+### 1. Movie Discovery
+- Browse available movies through a modern movie catalogue.
+- View movie posters and relevant movie information.
+- Explore movie genres, ratings, and details.
+- Discover currently available movies.
 
-## ✨ Key Features
+### 2. Movie Details
+- View detailed information about selected movies.
+- Access movie-related information before booking.
+- Navigate from the movie catalogue to the booking experience.
 
-- Movie discovery and search
-- Movie details, trailers, genres and ratings
-- Theatre and showtime selection
-- Interactive seat selection
-- User registration and login
-- Secure password hashing and JWT authentication
-- Movie ticket booking
-- Booking history and digital QR tickets
-- Coupon and discount functionality
-- Admin dashboard and management features
-- Responsive dark-themed user interface
+### 3. Theatre and Show Selection
+- Explore available theatres.
+- View available show information.
+- Select a preferred theatre and show for booking.
 
-## 📁 Project Structure
+### 4. Interactive Seat Selection
+- View the available seating layout.
+- Select seats for a movie booking.
+- Review the selected seats before proceeding.
+
+### 5. User Authentication
+- User registration and login.
+- Password hashing using bcryptjs.
+- JWT-based authentication.
+- Protected access to authorized functionality.
+
+### 6. Movie Ticket Booking
+- Select a movie, theatre, show, and seats.
+- Submit booking information through the backend.
+- Access booking-related information.
+- View digital ticket information where supported.
+
+### 7. Booking Management
+- View booking history.
+- Access booking details.
+- Manage booking-related information through the application.
+
+### 8. Coupon and Discount Functionality
+- Support for promotional coupon codes.
+- Validate coupon information through the application.
+- Apply eligible discounts during the booking process.
+
+### 9. Admin Functionality
+- Administrative dashboard.
+- Management functionality for supported application modules.
+- Access to administrative features through authorized access.
+
+### 10. Responsive User Interface
+- Modern dark-themed design.
+- Responsive layouts.
+- Interactive components and animations.
+- Smooth navigation and user experience.
+
+---
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, Vite |
+| Styling | Tailwind CSS |
+| Animation | Framer Motion |
+| HTTP Requests | Axios |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| ODM | Mongoose |
+| Authentication | JWT, bcryptjs |
+| Development Tools | VS Code, Postman |
+| Version Control | Git, GitHub |
+
+---
+
+## Project Architecture
+
+IMovies follows a client-server architecture.
+
+```text
+             USER
+               |
+               v
+       REACT FRONTEND
+               |
+               v
+          REST APIs
+               |
+               v
+       EXPRESS SERVER
+               |
+               v
+        CONTROLLERS
+               |
+               v
+          MODELS
+               |
+               v
+          MONGODB
+```
+
+The frontend communicates with the backend through REST API requests. Express handles incoming requests, controllers process application logic, and Mongoose models interact with MongoDB.
+
+---
+
+## Project Structure
 
 ```text
 IMovies-Final/
+│
 ├── client/
 │   ├── public/
 │   └── src/
+│       ├── assets/
+│       ├── components/
+│       ├── pages/
+│       ├── App.jsx
+│       └── main.jsx
+│
 ├── server/
 │   ├── config/
 │   ├── controllers/
@@ -52,54 +134,99 @@ IMovies-Final/
 │   ├── utils/
 │   ├── seed.js
 │   └── server.js
+│
 ├── .env.example
 ├── .gitignore
 ├── package.json
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+---
 
-### 1. Clone the repository
+## Database and Demo Data
+
+The application uses MongoDB to store its data.
+
+The database seed script prepares sample data for local development.
+
+| Data | Seeded Records |
+|---|---:|
+| Movies | 10 |
+| Theatres | 6 |
+| Coupons | 3 |
+
+### Sample Coupon Codes
+
+- `IMOVIES20`
+- `FIRST100`
+- `VIP150`
+
+Demo user and admin accounts are also created by the seed script for local testing.
+
+---
+
+## Installation and Setup
+
+### Prerequisites
+
+Install the following before running the project:
+
+- Node.js
+- npm
+- MongoDB
+- Git
+
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd IMovies-Final
+git clone https://github.com/sakshi-kumari99/IMovies.git
+cd IMovies
 ```
 
-### 2. Install dependencies
+### 2. Install Backend Dependencies
 
 ```bash
 cd server
 npm install
-cd ../client
-npm install
-cd ..
 ```
 
-### 3. Configure environment variables
+### 3. Install Frontend Dependencies
+
+```bash
+cd ../client
+npm install
+```
+
+### 4. Configure Environment Variables
 
 Create a `.env` file inside the `server` directory.
 
-Configure the required values using `.env.example` as a reference.
+Use the following configuration as a reference:
 
-Keep sensitive credentials private. Never upload your actual `.env` file to GitHub.
+```env
+PORT=5001
+MONGO_URI=mongodb://127.0.0.1:27017/imovies_final
+JWT_SECRET=your_private_secret
+```
 
-### 4. Start MongoDB
+Use a private secret for your local environment. Never upload your actual `.env` file to GitHub.
 
-Make sure MongoDB is running locally or configure a valid MongoDB connection URI.
+### 5. Start MongoDB
 
-### 5. Seed the database
+Make sure your MongoDB service is running.
 
-From the project root:
+### 6. Seed the Database
+
+Return to the project root:
 
 ```bash
+cd ..
 npm run seed
 ```
 
-This command populates the configured database with sample application data.
+This command inserts the sample movies, theatres, coupons, and demo accounts into the configured database.
 
-### 6. Run the backend
+### 7. Start the Backend
 
 Open a terminal:
 
@@ -108,48 +235,87 @@ cd server
 npm run dev
 ```
 
-Backend: `http://localhost:5001`
+Backend:
 
-### 7. Run the frontend
+`http://localhost:5001`
 
-Open another terminal:
+### 8. Start the Frontend
+
+Open a second terminal:
 
 ```bash
 cd client
 npm run dev
 ```
 
-Frontend: `http://localhost:5173`
+Frontend:
 
-### 8. Build the frontend
+`http://localhost:5173`
 
-From the project root:
+---
+
+## API Architecture
+
+The backend exposes REST API routes for the application's major modules.
+
+| Module | Purpose |
+|---|---|
+| Authentication | Registration and login |
+| Movies | Movie information and catalogue |
+| Theatres | Theatre information |
+| Bookings | Booking creation and retrieval |
+| Coupons | Coupon validation |
+| Administration | Authorized management operations |
+
+API requests are handled by the Express server, with MongoDB used for persistent data storage.
+
+---
+
+## Running the Production Build
+
+To create the frontend production build:
 
 ```bash
 npm run build
 ```
 
-## 🔐 Security Notes
-
-- Passwords are hashed before storage.
-- JWT authentication protects authorized routes.
-- Environment variables are used for sensitive configuration.
-- Payment functionality should be tested using test credentials or simulated mode only.
-
-## 🎯 Project Objective
-
-The objective of IMovies is to simplify movie ticket booking through a user-friendly platform that brings movie discovery, theatre selection, seat booking and digital ticket management together.
-
-## 👩‍💻 Project Attribution
-
-This repository is an adapted version of the original IMovies project by [Sonam287](https://github.com/Sonam287/IMovies), used with the original author's permission.
-
-I am continuing to work on understanding, testing, configuring and improving the project as part of my development learning journey.
-
-## 📌 Project Status
-
-Development and testing in progress.
+The generated production files are available in the frontend build output directory.
 
 ---
 
-**IMovies – Movie Ticket Booking Made Simple.**
+## Security Considerations
+
+- Passwords are hashed before storage.
+- JWT is used for authentication.
+- Protected functionality requires appropriate authorization.
+- Environment variables are used for sensitive configuration.
+- Actual secrets and credentials must remain outside the public repository.
+- Payment testing should use test mode or simulated transactions.
+
+---
+
+## Future Enhancements
+
+- Production payment gateway integration.
+- Email and SMS booking notifications.
+- Movie reviews and user ratings.
+- Advanced movie recommendation functionality.
+- Cloud database integration.
+- Production deployment and monitoring.
+- Enhanced analytics and reporting.
+
+---
+
+## Project Objective
+
+The objective of IMovies is to develop a convenient online movie ticket booking platform where users can explore movies, choose theatres and shows, select seats, and manage their bookings through a modern web interface.
+
+---
+
+## Repository
+
+**GitHub:** https://github.com/sakshi-kumari99/IMovies
+
+**Project:** IMovies — Movie Ticket Booking Made Simple
+
+**Developer:** Sakshi Kumari
