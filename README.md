@@ -312,6 +312,10 @@ The objective of IMovies is to develop a convenient online movie ticket booking 
 
 ---
 
+## 🎬 Project Demo
+
+[Watch IMovies Demo Video](https://drive.google.com/file/d/1aDp2UPzBn2UVLk0Z895sJHeTczMtVQA_/view?usp=sharing)
+
 ## Repository
 
 **GitHub:** https://github.com/sakshi-kumari99/IMovies
